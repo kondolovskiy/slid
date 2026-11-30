@@ -193,7 +193,7 @@ SLID.section("eng", {
           type: "choice",
           sk: "vocab",
           title: "Choose the correct answer.",
-          body: `<p>Taras likes football a lot. He plays it every day. What does he say?</p>`,
+          body: `<p>Ostap likes football a lot. He plays it every day. What does he say?</p>`,
           opts: [
             "I hate playing football.",
             "I don’t like playing football.",
@@ -202,7 +202,7 @@ SLID.section("eng", {
           correct: 2,
           hint: "A lot: how many dots?",
           fbOk: "Right.",
-          fbBad: "Taras likes football a lot.",
+          fbBad: "Ostap likes football a lot.",
           fbText: "A lot, every day: <b>I love playing football.</b> Love is ●●●."
         },
         {
@@ -587,7 +587,7 @@ SLID.section("eng", {
           eyebrow: "Guess!",
           title: "What do you think?",
           hyp: true,
-          body: `<p>Andrii: “Let’s play football!” Bohdan wants to play. What does he say?</p>`,
+          body: `<p>Andrii: “Let’s play football!” Daryna wants to play. What does she say?</p>`,
           opts: [
             "Good idea!",
             "Sorry, I can’t.",
@@ -596,7 +596,7 @@ SLID.section("eng", {
           correct: 0,
           fbTitle: "Let’s find out.",
           fbOk: "Good guess!",
-          fbText: "Bohdan says yes: <b>Good idea!</b> <i>Sorry, I can’t</i> says no."
+          fbText: "Daryna says yes: <b>Good idea!</b> <i>Sorry, I can’t</i> says no."
         },
         {
           type: "info",
