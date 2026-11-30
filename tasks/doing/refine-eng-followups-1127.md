@@ -1,10 +1,12 @@
 ---
+claimed_from: todo
+claimed_at: 2026-11-30T06:27:27.513Z
 id: refine-eng-followups-1127
 type: refine
 subject: eng
 depends_on: []
 status: todo
-claimed_by:
+claimed_by: orchestrator-refine
 created: 2026-11-27
 source: memory-curate (inbox 19.11–27.11, сесія eng-g7-11)
 priority: P3
