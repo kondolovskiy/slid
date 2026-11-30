@@ -713,9 +713,9 @@ SLID.section("eng", {
           type: "gaps",
           sk: "write",
           title: "Fill in the gaps.",
-          body: `<p>Maksym can’t come to Andrii’s school concert.</p>`,
-          text: "Hi Andrii! {*Sorry|Thank you}, I can’t come to the concert. I’m ill. {*See you|Back at} next week! Maksym",
-          hint: "Maksym can’t come. What does he say?",
+          body: `<p>Zoriana from Andrii’s class can’t come to the school concert.</p>`,
+          text: "Hi Andrii! {*Sorry|Thank you}, I can’t come to the concert. I’m ill. {*See you|Back at} next week! Zoriana",
+          hint: "Zoriana can’t come. What does she say?",
           fbOk: "Exactly.",
           fbBad: "Look at the rule: Sorry, I can’t come…",
           fbText: "<b>Sorry, I can’t come</b> to the concert. <b>See you</b> next week!"

@@ -188,7 +188,7 @@ SLID.section("eng", {
         {
           type: "info",
           title: "In a theatre",
-          body: `<ul><li>the <b>stage</b> → the actors and dancers are on it</li><li>the <b><u>au</u>dience</b> → the people who watch</li><li>a <b>seat</b> in a <b>row</b> → Row 3, Seat 12</li><li>the <b><u>box</u> office</b> → you buy tickets there</li><li>the <b><u>cur</u>tain</b> → it opens at the start of a play</li><li>the <b><u>in</u>terval</b> → a short break in the middle of a play</li></ul><p>A <b>play</b> is a story. Actors perform it on a stage.</p>`,
+          body: `<ul><li>the <b>stage</b> → the actors and dancers are on it</li><li>the <b><u>au</u>dience</b> → the people who watch</li><li>a <b>seat</b> in a <b>row</b> → Row 3, Seat 12</li><li>the <b><u>box</u> office</b> → you buy tickets there</li><li>the <b><u>cur</u>tain</b> → it opens at the start of a play</li><li>the <b><u>in</u>terval</b> → a short break in the middle of a play</li></ul><p>A <b>play</b> is a story. Actors <b>per<u>form</u></b> it on a stage.</p>`,
           cta: "Next"
         },
         {
@@ -222,10 +222,10 @@ SLID.section("eng", {
           type: "stress",
           sk: "phon",
           title: "Find the stressed syllable.",
-          words: ["+au|di|ence", "+in|ter|val", "+cur|tain"],
+          words: ["+au|di|ence", "per|+form", "+in|ter|val", "+cur|tain"],
           fbOk: "Yes!",
           fbBad: "Look at the underlined parts in the theatre words.",
-          fbText: "<u>au</u>dience, <u>in</u>terval, <u>cur</u>tain: the first part is strong in all three words."
+          fbText: "<u>au</u>dience, <u>in</u>terval, <u>cur</u>tain: the first part is strong. But per<u>form</u>: the second part is strong."
         },
         {
           type: "word",

@@ -62,7 +62,7 @@ SLID.section("eng", {
         {
           type: "info",
           title: "Types of shops",
-          body: `<ul><li>the <b><u>chem</u>ist’s</b> → medicine, toothpaste</li><li>the <b><u>news</u>agent’s</b> → newspapers, maga<u>zines</u>, sweets</li><li>the <b><u>butch</u>er’s</b> → meat, sausages</li><li>the <b><u>bak</u>er’s</b> = the bakery → bread, cakes</li><li>the <b><u>green</u>grocer’s</b> → fruit, vegetables</li></ul><p>We say <b>the chemist’s</b> or <b>the chemist</b>. Both are OK.</p><p>The <u>underlined</u> part is strong.</p>`,
+          body: `<ul><li>the <b><u>chem</u>ist’s</b> → medicine, toothpaste</li><li>the <b><u>news</u>agent’s</b> → newspapers, magazines, sweets</li><li>the <b><u>butch</u>er’s</b> → meat, sausages</li><li>the <b><u>bak</u>er’s</b> = the bakery → bread, cakes</li><li>the <b><u>green</u>grocer’s</b> → fruit (apples, ba<u>na</u>nas), vegetables</li></ul><p>We say <b>the chemist’s</b> or <b>the chemist</b>. Both are OK.</p><p>The <u>underlined</u> part is strong.</p>`,
           cta: "Next"
         },
         {
@@ -96,10 +96,10 @@ SLID.section("eng", {
           type: "stress",
           sk: "phon",
           title: "Find the stressed syllable.",
-          words: ["+chem|ist", "+news|a|gent", "mag|a|+zine", "+green|gro|cer"],
+          words: ["+chem|ist", "+news|a|gent", "ba|+na|na", "+green|gro|cer"],
           fbOk: "Yes!",
           fbBad: "Look at the underlined parts in the list of shops.",
-          fbText: "<u>chem</u>ist, <u>news</u>agent, <u>green</u>grocer: the first part is strong. maga<u>zine</u>: the last part is strong."
+          fbText: "<u>chem</u>ist, <u>news</u>agent, <u>green</u>grocer: the first part is strong. ba<u>na</u>na: the middle part is strong."
         },
         {
           type: "pick",

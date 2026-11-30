@@ -1,6 +1,6 @@
 /* Слід · Англійська мова, 8 клас — «Schools in Ukraine and abroad» (e8s6)
    Програма: МП-ІМ (5–9 кл., наказ МОН № 795 від 12.07.2021), 8 кл.: тема «Шкільне життя» — школи в Україні та за
-   кордоном; типи шкіл, приміщення, обладнання; правила поведінки (PDF с. 32, розд. 5.2.2); граматика B1 (с. 34–35):
+   кордоном; типи шкіл, приміщення, обладнання; правила поведінки (PDF с. 33, розд. 5.2.2); граматика B1 (с. 34–35):
    Must — deductions, Could / Might — possibility (нове); May, Could — permission, be allowed to (наш; розширення
    e5s2l6); Must — obligation: mustn’t vs don’t have to (розширення e6s6l4, e6s5l5); розподіл — content/eng/plan.js,
    reports/verify/plan-eng-g7-8-9.md, reports/verify/curate-eng-plan-g7-9.md:

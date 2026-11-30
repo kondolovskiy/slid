@@ -971,7 +971,7 @@ SLID.section("eng", {
           sk: "func",
           eyebrow: "Task 6",
           title: "Choose the correct answer.",
-          body: `<p>Andrii is at the ticket office. The woman speaks very fast. Andrii doesn’t understand. What does he say?</p>`,
+          body: `<p>On Sunday, Andrii and Dad are at the ticket office in Chernihiv. They need tickets back to Kyiv. The woman speaks very fast. Andrii doesn’t understand. What does he say?</p>`,
           opts: [
             "Sorry, could you say that again, please?",
             "Single or return?",

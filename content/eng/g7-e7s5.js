@@ -1,6 +1,6 @@
 /* Слід · Англійська мова, 7 клас — «Sport: competitions and clubs» (e7s5)
    Програма: МП-ІМ (5–9 кл., наказ МОН № 795 від 12.07.2021), 7 кл.: тема «Спорт» — види спорту, спортивні змагання,
-   відомі спортсмени, клуби й секції (PDF с. 32, розд. 5.2.1); функції — надавати оцінку (с. 33); граматика B1 (с. 34–35,
+   відомі спортсмени, клуби й секції (PDF с. 32, розд. 5.2.1); функції — надавати оцінку (с. 32); граматика B1 (с. 34–35,
    розд. 5.4.1): Used to (no longer true), Past continuous (negative, questions, reason), Superlatives with noun and
    to-infinitive; повторення — Past Simple irregular (e6s3l4), could (e6s4l3); розподіл — content/eng/plan.js,
    reports/verify/plan-eng-g7-8-9.md, reports/verify/curate-eng-plan-g7-9.md (Р3: while і питання з Past Continuous —
@@ -167,7 +167,7 @@ SLID.section("eng", {
           type: "intro",
           eyebrow: "Lesson 2",
           title: "Which club for Taras?",
-          body: `<p class="lead">Taras doesn’t do much sport. But this year he wants to try! He finds three posts on a website for young people in Lviv.</p><p><i><b>Lviv Junior Athletics Club.</b> Running and jumping for ages 11–15. Beginners are welcome! Training: Mondays and Thursdays, 5–7 pm. Coach: Mr Hnatiuk. Bring trainers and water.</i></p><p><i><b>Lions Volleyball Club.</b> For good players only, no beginners. Training: three times a week.</i></p><p><i><b>Judo Club.</b> Beginners are welcome! Training: Tuesdays and Saturdays.</i></p><p>Taras is free on Mondays and Thursdays. Which club is right for him?</p>`,
+          body: `<p class="lead">Taras played football and basketball when he was younger, but now he doesn’t do much sport. This year he wants to try a new sport! He finds three posts on a website for young people in Lviv.</p><p><i><b>Lviv Junior Athletics Club.</b> Running and jumping for ages 11–15. Beginners are welcome! Training: Mondays and Thursdays, 5–7 pm. Coach: Mr Hnatiuk. Bring trainers and water.</i></p><p><i><b>Lions Volleyball Club.</b> For good players only, no beginners. Training: three times a week.</i></p><p><i><b>Judo Club.</b> Beginners are welcome! Training: Tuesdays and Saturdays.</i></p><p>Taras is free on Mondays and Thursdays. Which club is right for him?</p>`,
           cta: "Let’s see"
         },
         {
@@ -373,7 +373,7 @@ SLID.section("eng", {
           type: "gaps",
           sk: "gram",
           title: "Fill in the gaps.",
-          text: "Mariia didn’t {*use|used|uses} to like running. {*Did|Was|Used} you use to play football, Ruby? – Yes, I {*did|used|was}. I {*didn’t|wasn’t|don’t} use to swim, but now I love it!",
+          text: "Mariia didn’t {*use|using|uses} to like running. {*Did|Was|Used} you use to play football, Ruby? – Yes, I {*did|used|was}. I {*didn’t|wasn’t|don’t} use to swim, but now I love it!",
           hint: "Not and questions need did. After did: use to.",
           fbOk: "Well done!",
           fbBad: "Look at the rule: didn’t use to, Did you use to…? – Yes, I did.",

@@ -81,7 +81,7 @@ SLID.section("eng", {
         {
           type: "info",
           title: "Who makes the news?",
-          body: `<ul><li>a <b>headline</b> → the title of a news story, in big letters</li><li>an <b>article</b> → a text in a newspaper, a magazine or on a website</li><li>a <b>journalist</b> → writes articles</li><li>a <b>reporter</b> → a journalist who finds the news and reports it</li><li>a <b>photographer</b> → takes photos</li></ul><p><u>head</u>line, <u>ar</u>ticle, <u>jour</u>nalist, re<u>por</u>ter</p>`,
+          body: `<ul><li>a <b>headline</b> → the title of a news story, in big letters</li><li>an <b>article</b> → a text in a newspaper, a magazine or on a website</li><li>a <b>journalist</b> → writes articles</li><li>a <b>reporter</b> → a journalist who finds the news and reports it</li><li>a <b>photographer</b> → takes photos</li></ul><p><u>head</u>line, <u>ar</u>ticle, <u>jour</u>nalist, re<u>por</u>ter, pho<u>tog</u>rapher</p>`,
           cta: "Next"
         },
         {
@@ -99,10 +99,10 @@ SLID.section("eng", {
           type: "stress",
           sk: "phon",
           title: "Find the stressed syllable.",
-          words: ["+news|pa|per", "ma|ga|+zine", "+jour|na|list", "re|+por|ter"],
+          words: ["+news|pa|per", "pho|+tog|ra|pher", "+jour|na|list", "re|+por|ter"],
           fbOk: "Well done!",
           fbBad: "Look at the underlined parts in the rules.",
-          fbText: "<u>news</u>paper, maga<u>zine</u>, <u>jour</u>nalist, re<u>por</u>ter."
+          fbText: "<u>news</u>paper, pho<u>tog</u>rapher, <u>jour</u>nalist, re<u>por</u>ter."
         },
         {
           type: "word",

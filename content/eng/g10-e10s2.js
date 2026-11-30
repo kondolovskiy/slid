@@ -70,7 +70,7 @@ SLID.section("eng", {
         {
           type: "info",
           title: "Sport in our lives",
-          body: `<ul><li><b>keep fit</b> → stay healthy and strong</li><li><b>deal with stress</b> → feel calm again after worries</li><li><b>discipline</b> → doing what you must, even when it’s hard</li><li><b>team spirit</b> → the members of a team support each other</li><li><b>fair play</b> → playing honestly and by the rules</li><li>a <b>role model</b> → a person you admire and want to be like</li><li><b>bring people together</b> → help people feel like one group</li><li>a <b>spectator</b> → a person who watches a sports event</li></ul><p><u>dis</u>cipline, spec<u>ta</u>tor, <u>ath</u>lete, compe<u>ti</u>tion</p>`,
+          body: `<ul><li><b>keep fit</b> → stay healthy and strong</li><li><b>deal with stress</b> → feel calm again after worries</li><li><b>discipline</b> → doing what you must, even when it’s hard</li><li><b>team spirit</b> → the members of a team support each other</li><li><b>fair play</b> → playing honestly and by the rules</li><li>a <b>role model</b> → a person you admire and want to be like</li><li><b>bring people together</b> → help people feel like one group</li><li>a <b>spectator</b> → a person who watches a sports event</li></ul><p><u>dis</u>cipline, ad<u>mire</u>, <u>ath</u>lete, compe<u>ti</u>tion</p>`,
           cta: "Next"
         },
         {
@@ -112,10 +112,10 @@ SLID.section("eng", {
           type: "stress",
           sk: "phon",
           title: "Find the stressed syllable.",
-          words: ["+dis|ci|pline", "spec|+ta|tor", "+ath|lete", "com|pe|+ti|tion"],
+          words: ["+dis|ci|pline", "ad|+mire", "+ath|lete", "com|pe|+ti|tion"],
           fbOk: "Good eye!",
           fbBad: "Look at the underlined parts in the list.",
-          fbText: "<u>dis</u>cipline, spec<u>ta</u>tor, <u>ath</u>lete, compe<u>ti</u>tion."
+          fbText: "<u>dis</u>cipline, ad<u>mire</u>, <u>ath</u>lete, compe<u>ti</u>tion."
         },
         {
           type: "pick",

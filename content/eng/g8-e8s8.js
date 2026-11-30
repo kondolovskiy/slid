@@ -434,7 +434,7 @@ SLID.section("eng", {
           type: "intro",
           eyebrow: "Lesson 4",
           title: "Is Canada bigger than Ukraine?",
-          body: `<p class="lead">Andrii and Maksym make a fact file for their English lessons.</p><p><b>Area</b></p><ul><li>Canada: almost 10 million km².</li><li>Ukraine: about 600,000 km².</li><li>The UK: about 240,000 km².</li><li>Ireland: about 70,000 km².</li></ul><p><b>Population</b></p><ul><li>The UK: about 67 million (2021).</li><li>Canada: about 37 million (2021).</li><li>Ireland: about 5.1 million (2022).</li><li>New Zealand: about 5 million (2023).</li></ul><p><b>Maksym:</b> Canada is much bigger than Ukraine!<br><b>Andrii:</b> Yes, but look at the population of the UK.</p><p>Is a big country always a country with a lot of people?</p>`,
+          body: `<p class="lead">Andrii and Maksym make a fact file for their English lessons.</p><p><b>Area</b></p><ul><li>Canada: almost 10 million km².</li><li>Ukraine: more than 600,000 km².</li><li>The UK: about 240,000 km².</li><li>Ireland: about 70,000 km².</li></ul><p><b>Population</b></p><ul><li>The UK: about 67 million (2021).</li><li>Canada: about 37 million (2021).</li><li>Ireland: about 5.1 million (2022).</li><li>New Zealand: about 5 million (2023).</li></ul><p><b>Maksym:</b> Canada is much bigger than Ukraine!<br><b>Andrii:</b> Yes, but look at the population of the UK.</p><p>Is a big country always a country with a lot of people?</p>`,
           cta: "Let’s see"
         },
         {
@@ -464,7 +464,7 @@ SLID.section("eng", {
           type: "gaps",
           sk: "gram",
           title: "Fill in the gaps.",
-          body: `<p>Area: Ukraine – about 600,000 km², the UK – about 240,000 km², Ireland – about 70,000 km².</p>`,
+          body: `<p>Area: Ukraine – more than 600,000 km², the UK – about 240,000 km², Ireland – about 70,000 km².</p>`,
           text: "Ukraine is {*much|a bit} bigger than the UK. Ireland is {*much|a bit} smaller than the UK. The UK is {*much|very} smaller than Ukraine.",
           hint: "Compare the numbers. Is the difference big or small?",
           fbOk: "Exactly.",
@@ -504,7 +504,7 @@ SLID.section("eng", {
           type: "word",
           sk: "gram",
           title: "Write the missing word: much or a bit.",
-          body: `<p>Area: Australia – about 7.7 million km², Ukraine – about 600,000 km².</p>`,
+          body: `<p>Area: Australia – about 7.7 million km², Ukraine – more than 600,000 km².</p>`,
           before: "Australia is",
           after: "bigger than Ukraine.",
           answer: "much",

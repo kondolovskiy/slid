@@ -38,7 +38,7 @@ SLID.section("eng", {
           type: "intro",
           eyebrow: "Lesson 1",
           title: "What sport do you do?",
-          body: `<p class="lead">The penfriend club has a new question: “What sport do you do?”</p><p><b>Andrii:</b> I play football with my friends on Saturdays.<br><b>Emma:</b> I go swimming. I’m in the school swimming team!<br><b>Oksana:</b> I do karate.<br><b>Taras:</b> I don’t do much sport. I take photos! My classmate Myroslava does athletics.</p><p>Play, go or do: do you remember the rule?</p>`,
+          body: `<p class="lead">The penfriend club has a new question: “What sport do you do?”</p><p><b>Andrii:</b> I play football with my friends on Saturdays.<br><b>Emma:</b> I go swimming. I’m in the school swimming team!<br><b>Oksana:</b> I do karate.<br><b>Taras:</b> I played basketball and football when I was younger, but now I don’t do much sport. I take photos! My classmate Myroslava does athletics.</p><p>Play, go or do: do you remember the rule?</p>`,
           cta: "Let’s see"
         },
         {
@@ -132,7 +132,7 @@ SLID.section("eng", {
           eyebrow: "Final",
           title: "Complete the sentences.",
           body: `<p>Taras writes to Emma about sport in his class.</p>`,
-          text: "In my class, lots of people {*do|go|make} sport. Ostap {*plays|does|goes} football in the school team. Myroslava does {*athletics|tennis|swimming}: she runs and jumps. I don’t do much sport, but I {*take|make|do} photos of my friends!",
+          text: "In my class, lots of people {*do|go|make} sport. Ostap {*plays|does|goes} football in the school team. Myroslava does {*athletics|tennis|swimming}: she runs and jumps. I don’t do much sport now, but I {*take|make|do} photos of my friends!",
           hint: "Sport in general: do or play sport. Photos: take photos.",
           fbOk: "Well done!",
           fbBad: "Check the rule: play + a ball game, do + other sports.",

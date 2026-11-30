@@ -410,7 +410,7 @@ SLID.pool("eng", {
       steps: ["Emma’s family has a Sunday roast <b>on Sundays</b>. Dad cooks the chicken <b>in the oven</b>.", "They eat it <b>with potatoes</b> and vegetables."] },
     { id: "a62", lesson: "e6s3l6", lvl: 3, sk: "read", src: "mpim с. 16",
       type: "choice", title: "Read and choose.",
-      body: "<p><i>Last Sunday, Grandma and Grandad visited us. Dad cooked a Sunday roast. At four o’clock, we had afternoon tea. I ate two scones with jam and cream, and Tom ate a piece of chocolate cake. – Emma</i></p><p>What did Tom eat at afternoon tea?</p>",
+      body: "<p><i>Last Sunday, we visited Grandad. He cooked a Sunday roast at his house. At four o’clock, we had afternoon tea. I ate two scones with jam and cream, and Tom ate a piece of chocolate cake. – Emma</i></p><p>What did Tom eat at afternoon tea?</p>",
       opts: ["a piece of chocolate cake", "two scones with jam and cream", "roast meat with potatoes"],
       correct: 0,
       hint: "Who ate the scones? Find Tom in the text.",

@@ -203,7 +203,7 @@ SLID.section("eng", {
           type: "build",
           sk: "gram",
           title: "Put the words in order.",
-          body: `<p>Taras asks Emma about her cousins. Emma answers: “Yes, I have. I’ve got one cousin, Jack.”</p>`,
+          body: `<p>Taras asks Emma about her cousins. Emma answers: “Yes, I have. I’ve got two cousins, Jack and Leah.”</p>`,
           tiles: ["Have", "you", "got", "any", "cousins"],
           answer: "Have you got any cousins?",
           extra: ["has"],

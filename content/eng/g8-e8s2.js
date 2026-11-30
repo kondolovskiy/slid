@@ -87,7 +87,7 @@ SLID.section("eng", {
         {
           type: "info",
           title: "Advice: should and shouldn’t",
-          body: `<p>Do you remember <b>should</b>? We use it to give advice.</p><ul><li>You <b>should</b> go to bed earlier.</li><li>You <b>shouldn’t</b> eat crisps every day.</li></ul><p>should / shouldn’t + verb. No <i>to</i>, no <i>-s</i>.<br>Not: <s>You should to sleep more.</s> <s>He shoulds…</s></p>`,
+          body: `<p>Do you remember <b>should</b>? We use it to give <b>ad<u>vice</u></b>.</p><ul><li>You <b>should</b> go to bed earlier.</li><li>You <b>shouldn’t</b> eat crisps every day.</li></ul><p>should / shouldn’t + verb. No <i>to</i>, no <i>-s</i>.<br>Not: <s>You should to sleep more.</s> <s>He shoulds…</s></p>`,
           cta: "Next"
         },
         {
@@ -118,10 +118,10 @@ SLID.section("eng", {
           type: "stress",
           sk: "phon",
           title: "Find the stressed syllable.",
-          words: ["+life|style", "+ex|er|cise", "+health|y", "+en|er|gy"],
+          words: ["+life|style", "ad|+vice", "+ex|er|cise", "+en|er|gy"],
           fbOk: "Well done!",
-          fbBad: "Look at the underlined parts in the rules.",
-          fbText: "<u>life</u>style, <u>ex</u>ercise, <u>health</u>y, <u>en</u>ergy: the stress is on the first part."
+          fbBad: "Look at the underlined parts in the rules: lifestyle, exercise, energy, advice.",
+          fbText: "<u>life</u>style, <u>ex</u>ercise, <u>en</u>ergy: the stress is on the first part. But ad<u>vice</u>: the second part is strong."
         },
         {
           type: "gaps",
@@ -755,7 +755,7 @@ SLID.section("eng", {
           body: `<p>18 pupils watch videos. That’s more than any other activity in the survey.</p>`,
           before: "Watching videos is the most",
           after: "activity in our class.",
-          answer: ["popular", "common"],
+          answer: ["popular", "common", "liked"],
           hint: "Look at the rules: the most … activity.",
           fbOk: "Well done!",
           fbBad: "The activity that most people do is the most p…",

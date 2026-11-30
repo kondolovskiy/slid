@@ -368,12 +368,12 @@ SLID.section("eng", {
           type: "gaps",
           sk: "gram",
           title: "Fill in the gaps.",
-          body: `<p>Emma writes about her friends.</p>`,
-          text: "Andrii {*plays|play} football on Mondays. Mariia {*goes|go} skating at the weekend. Oksana {*does|do} karate. My friends and I {*go|goes} cycling after school.",
+          body: `<p>Emma writes about her friends and her brother Tom.</p>`,
+          text: "Andrii {*plays|play} football on Mondays. Tom {*goes|go} skating at the weekend. Oksana {*does|do} karate. My friends and I {*go|goes} cycling after school.",
           hint: "Is it he, she or we?",
           fbOk: "Good eye!",
           fbBad: "Look at the list: he, she or we?",
-          fbText: "He, she: Andrii <b>plays</b>, Mariia <b>goes</b>, Oksana <b>does</b>. My friends and I are <b>we</b>: we <b>go</b>."
+          fbText: "He, she: Andrii <b>plays</b>, Tom <b>goes</b>, Oksana <b>does</b>. My friends and I are <b>we</b>: we <b>go</b>."
         },
         {
           type: "word",
