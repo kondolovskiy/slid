@@ -1,6 +1,6 @@
 # Стиль і складність: eng
 
-Згенеровано: 2026-11-27 · tools/stats.mjs
+Згенеровано: 2026-11-30 · tools/stats.mjs
 
 | урок | клас | екр. | частка завдань | слів/екран | макс. слів | макс. текст | слів/речення | довгі слова | типів | прапорці |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | e4s2l7 Welcome to my new home! (фінал) | 4 | 7 | 0.86 | 24 | 33 | 29 | 5.3 | 0.033 | 4 | — |
 | e4s3l1 Sports: play, go and do | 4 | 10 | 0.7 | 22 | 41 | 38 | 4.8 | 0.061 | 6 | typeVariety нетипово для сім'ї (z=2.4) |
 | e4s3l2 How often? Always, usually, sometimes, never | 4 | 10 | 0.6 | 22 | 42 | 38 | 4.3 | 0.114 | 4 | — |
-| e4s3l3 My week: on Mondays, at the weekend | 4 | 10 | 0.6 | 27 | 44 | 40 | 4.8 | 0.066 | 4 | — |
+| e4s3l3 My week: on Mondays, at the weekend | 4 | 10 | 0.6 | 28 | 44 | 40 | 4.9 | 0.062 | 4 | — |
 | e4s3l4 And, but, or: what I like | 4 | 9 | 0.67 | 26 | 38 | 34 | 4.7 | 0.066 | 5 | — |
 | e4s3l5 Favourite heroes from books and films | 4 | 9 | 0.67 | 28 | 52 | 47 | 4.5 | 0.06 | 5 | — |
 | e4s3l6 A post about my hobby | 4 | 9 | 0.78 | 30 | 47 | 44 | 5 | 0.081 | 6 | gradedShare нетипово для сім'ї (z=2.5); typeVariety нетипово для сім'ї (z=2.4) |
@@ -58,7 +58,7 @@
 | e4s8l3 Happy New Year! Celebrations in Ukraine and the UK | 4 | 9 | 0.67 | 24 | 46 | 42 | 4.3 | 0.107 | 5 | — |
 | e4s8l4 School events: a concert, a sports day, a fair | 4 | 8 | 0.63 | 29 | 51 | 43 | 5.2 | 0.036 | 4 | — |
 | e4s8l5 Every day or now? I play, I’m playing | 4 | 9 | 0.67 | 26 | 47 | 40 | 4.6 | 0.089 | 5 | — |
-| e4s8l6 Notes and messages to friends | 4 | 9 | 0.67 | 25 | 38 | 35 | 4.5 | 0.058 | 4 | — |
+| e4s8l6 Notes and messages to friends | 4 | 9 | 0.67 | 25 | 38 | 35 | 4.6 | 0.065 | 4 | — |
 | e4s8l7 Party time! (фінал) | 4 | 7 | 0.86 | 26 | 43 | 35 | 4.4 | 0.038 | 3 | — |
 | e5s1l1 My family tree: who is who? | 5 | 8 | 0.63 | 28 | 42 | 37 | 4.9 | 0.118 | 4 | — |
 | e5s1l2 Have you got any brothers or sisters? | 5 | 9 | 0.78 | 31 | 56 | 50 | 5 | 0.034 | 5 | — |
@@ -99,7 +99,7 @@
 | e5s6l2 I love drawing, I don’t like running | 5 | 10 | 0.6 | 25 | 43 | 38 | 4.4 | 0.038 | 5 | — |
 | e5s6l3 Swimming is fun! My hobby | 5 | 10 | 0.7 | 27 | 46 | 43 | 4.9 | 0.044 | 5 | — |
 | e5s6l4 I can swim well, but I can’t skate | 5 | 10 | 0.7 | 28 | 47 | 44 | 4.4 | 0.032 | 5 | — |
-| e5s6l5 Let’s go! Saying yes or no | 5 | 10 | 0.6 | 27 | 58 | 52 | 4.6 | 0.029 | 6 | — |
+| e5s6l5 Let’s go! Saying yes or no | 5 | 10 | 0.6 | 27 | 58 | 52 | 4.6 | 0.033 | 6 | — |
 | e5s6l6 School holidays: what do you like doing? | 5 | 10 | 0.7 | 31 | 53 | 50 | 5.4 | 0.076 | 5 | — |
 | e5s6l7 Hobby day at the club (фінал) | 5 | 8 | 0.88 | 28 | 38 | 34 | 4.9 | 0.046 | 4 | — |
 | e5s7l1 Places in town: a library, a bank, a park | 5 | 8 | 0.63 | 31 | 59 | 56 | 5.7 | 0.074 | 5 | — |
@@ -124,7 +124,7 @@
 | e5s9l6 My travel diary | 5 | 9 | 0.78 | 31 | 49 | 46 | 5.2 | 0.089 | 6 | — |
 | e5s9l7 Emma’s trip to Ukraine (фінал) | 5 | 8 | 0.88 | 21 | 36 | 33 | 4.7 | 0.076 | 3 | — |
 | e5s10l1 Ukraine on the map | 5 | 9 | 0.56 | 30 | 48 | 45 | 5.5 | 0.03 | 4 | — |
-| e5s10l2 Where do people speak English? | 5 | 10 | 0.6 | 26 | 43 | 39 | 4.3 | 0.201 | 6 | longWordShare=0.201 поза [0; 0.14]; longWordShare нетипово для сім'ї (z=4.3) |
+| e5s10l2 Where do people speak English? | 5 | 10 | 0.6 | 26 | 43 | 39 | 4.3 | 0.201 | 6 | longWordShare=0.201 поза [0; 0.14]; longWordShare нетипово для сім'ї (z=4.2) |
 | e5s10l3 The UK: England, Scotland, Wales and Northern Ireland | 5 | 10 | 0.6 | 24 | 43 | 38 | 4.2 | 0.09 | 5 | — |
 | e5s10l4 Bigger or smaller? Comparing countries | 5 | 9 | 0.56 | 28 | 48 | 42 | 4.7 | 0.05 | 4 | — |
 | e5s10l5 The longest river, the highest mountain | 5 | 10 | 0.6 | 30 | 53 | 48 | 5.3 | 0.029 | 5 | — |
@@ -137,21 +137,21 @@
 | e6s1l5 He looks happy! Very, quite, really | 6 | 11 | 0.55 | 31 | 60 | 49 | 5 | 0.029 | 6 | — |
 | e6s1l6 She looks like her mum, but she’s like her dad | 6 | 9 | 0.78 | 34 | 46 | 41 | 5.5 | 0.023 | 5 | — |
 | e6s1l7 People from the English club (фінал) | 6 | 7 | 0.86 | 23 | 32 | 25 | 5.3 | 0.043 | 3 | — |
-| e6s2l1 At the chemist’s, at the newsagent’s: types of shops | 6 | 9 | 0.67 | 30 | 61 | 56 | 5.5 | 0.13 | 6 | longWordShare нетипово для сім'ї (z=2.1) |
+| e6s2l1 At the chemist’s, at the newsagent’s: types of shops | 6 | 9 | 0.67 | 31 | 61 | 56 | 5.5 | 0.132 | 6 | longWordShare нетипово для сім'ї (z=2.2) |
 | e6s2l2 Why do you go there? To buy some bread | 6 | 9 | 0.67 | 37 | 60 | 57 | 6.1 | 0.09 | 6 | — |
 | e6s2l3 A few, both, all, no: a shopping list | 6 | 10 | 0.6 | 33 | 65 | 61 | 5.7 | 0.041 | 5 | — |
 | e6s2l4 Paying and getting change: pounds and hryvnias | 6 | 10 | 0.7 | 35 | 59 | 56 | 4.8 | 0.029 | 4 | — |
 | e6s2l5 Can I help you? In a clothes shop | 6 | 9 | 0.78 | 40 | 59 | 56 | 5.1 | 0.043 | 5 | readWordsPerScreen нетипово для сім'ї (z=2.3) |
-| e6s2l6 It’s too big! Too small, too expensive | 6 | 10 | 0.6 | 38 | 75 | 63 | 5.7 | 0.044 | 4 | maxReadWords нетипово для сім'ї (z=2.5) |
+| e6s2l6 It’s too big! Too small, too expensive | 6 | 10 | 0.6 | 38 | 75 | 63 | 5.7 | 0.044 | 4 | maxReadWords нетипово для сім'ї (z=2.4) |
 | e6s2l7 A shopping day in Lviv (фінал) | 6 | 7 | 0.86 | 27 | 51 | 42 | 5 | 0.044 | 4 | maxReadWords нетипово для сім'ї (z=3); maxText нетипово для сім'ї (z=2.5) |
-| e6s3l1 What’s on the menu? Names of dishes | 6 | 10 | 0.6 | 34 | 77 | 73 | 5.7 | 0.044 | 5 | maxReadWords нетипово для сім'ї (z=2.7); maxText нетипово для сім'ї (z=2.9) |
+| e6s3l1 What’s on the menu? Names of dishes | 6 | 10 | 0.6 | 34 | 77 | 73 | 5.7 | 0.044 | 5 | maxReadWords нетипово для сім'ї (z=2.7); maxText нетипово для сім'ї (z=2.8) |
 | e6s3l2 What’s in it? It’s made with… | 6 | 11 | 0.64 | 31 | 58 | 55 | 5.7 | 0.108 | 6 | — |
-| e6s3l3 First, then, after that: a simple recipe | 6 | 9 | 0.67 | 32 | 71 | 66 | 5.8 | 0.068 | 5 | maxReadWords нетипово для сім'ї (z=2); maxText нетипово для сім'ї (z=2) |
+| e6s3l3 First, then, after that: a simple recipe | 6 | 9 | 0.67 | 32 | 71 | 66 | 5.8 | 0.068 | 5 | — |
 | e6s3l4 We ate pancakes: irregular verbs | 6 | 10 | 0.7 | 26 | 72 | 65 | 4.6 | 0.092 | 6 | maxReadWords нетипово для сім'ї (z=2.1) |
 | e6s3l5 Did you try it? I didn’t like it: questions and negatives | 6 | 10 | 0.7 | 28 | 68 | 64 | 4.4 | 0.056 | 6 | — |
 | e6s3l6 Food traditions in Ukraine and the UK | 6 | 10 | 0.6 | 39 | 64 | 59 | 6.4 | 0.083 | 5 | readWordsPerScreen нетипово для сім'ї (z=2); sentenceWords нетипово для сім'ї (z=2) |
 | e6s3l7 Lunch for Grandma and Grandad (фінал) | 6 | 7 | 0.86 | 21 | 31 | 26 | 5 | 0.114 | 4 | longWordShare нетипово для сім'ї (z=2) |
-| e6s4l1 Football, judo, swimming: kinds of sport | 6 | 9 | 0.67 | 28 | 63 | 58 | 5.6 | 0.081 | 6 | — |
+| e6s4l1 Football, judo, swimming: kinds of sport | 6 | 9 | 0.67 | 29 | 74 | 69 | 5.7 | 0.081 | 6 | maxReadWords нетипово для сім'ї (z=2.3); maxText нетипово для сім'ї (z=2.3) |
 | e6s4l2 Which sport do you prefer and why? | 6 | 10 | 0.6 | 25 | 49 | 46 | 4.6 | 0.073 | 6 | — |
 | e6s4l3 I could swim when I was five | 6 | 9 | 0.78 | 31 | 51 | 47 | 5.3 | 0.027 | 5 | — |
 | e6s4l4 What were you doing at six o’clock? The Past Continuous | 6 | 10 | 0.6 | 31 | 60 | 57 | 5 | 0.065 | 5 | — |
@@ -164,7 +164,7 @@
 | e6s5l4 Packing a suitcase: it might be cold | 6 | 11 | 0.64 | 28 | 59 | 55 | 4.9 | 0.044 | 6 | — |
 | e6s5l5 Tickets and passports: you have to show them | 6 | 10 | 0.6 | 36 | 62 | 57 | 5.4 | 0.018 | 5 | — |
 | e6s5l6 Buying a train ticket at the station | 6 | 10 | 0.6 | 35 | 54 | 50 | 5.2 | 0.019 | 5 | — |
-| e6s5l7 Ready for the journey (фінал) | 6 | 7 | 0.86 | 25 | 36 | 32 | 5.3 | 0.081 | 4 | — |
+| e6s5l7 Ready for the journey (фінал) | 6 | 7 | 0.86 | 26 | 36 | 32 | 5.4 | 0.081 | 4 | — |
 | e6s6l1 My favourite subject and why | 6 | 10 | 0.6 | 26 | 41 | 36 | 4.8 | 0.123 | 6 | — |
 | e6s6l2 Projects, tests, experiments: what we do in lessons | 6 | 10 | 0.6 | 36 | 53 | 50 | 5.5 | 0.082 | 5 | — |
 | e6s6l3 A subject that I love, a teacher who helps | 6 | 9 | 0.67 | 34 | 56 | 50 | 6.5 | 0.069 | 6 | sentenceWords нетипово для сім'ї (z=2.2) |
@@ -172,7 +172,7 @@
 | e6s6l5 You should ask for help: advice | 6 | 10 | 0.6 | 32 | 52 | 46 | 5.4 | 0.046 | 5 | — |
 | e6s6l6 The best lesson of the year | 6 | 10 | 0.7 | 37 | 52 | 49 | 5.8 | 0.062 | 5 | — |
 | e6s6l7 Our school magazine (фінал) | 6 | 8 | 0.88 | 26 | 40 | 27 | 5.4 | 0.077 | 4 | — |
-| e6s7l1 Kyiv on the map: a city on the Dnipro | 6 | 8 | 0.75 | 34 | 76 | 73 | 6.2 | 0.015 | 4 | maxReadWords нетипово для сім'ї (z=2.6); maxText нетипово для сім'ї (z=2.9) |
+| e6s7l1 Kyiv on the map: a city on the Dnipro | 6 | 8 | 0.75 | 34 | 76 | 73 | 6.2 | 0.015 | 4 | maxReadWords нетипово для сім'ї (z=2.5); maxText нетипово для сім'ї (z=2.8) |
 | e6s7l2 The main street, the main square: sightseeing in Kyiv | 6 | 10 | 0.6 | 35 | 58 | 53 | 6 | 0.1 | 4 | — |
 | e6s7l3 When was it built? Old buildings in Kyiv | 6 | 11 | 0.64 | 33 | 53 | 49 | 6.4 | 0.104 | 6 | sentenceWords нетипово для сім'ї (z=2) |
 | e6s7l4 Have you ever been to Kyiv? | 6 | 9 | 0.78 | 30 | 58 | 53 | 4.7 | 0.037 | 5 | — |
@@ -190,7 +190,7 @@
 | e7s1l2 I’ve just washed the dishes: just and already | 7 | 11 | 0.64 | 34 | 57 | 52 | 5.7 | 0.079 | 5 | — |
 | e7s1l3 Have you tidied your room yet? | 7 | 11 | 0.73 | 31 | 56 | 51 | 5.2 | 0.066 | 5 | — |
 | e7s1l4 We’ve lived here for ten years: for and since | 7 | 11 | 0.64 | 31 | 57 | 51 | 6.1 | 0.049 | 6 | — |
-| e7s1l5 We made it ourselves: myself, yourself, ourselves | 7 | 11 | 0.73 | 27 | 49 | 46 | 5 | 0.04 | 6 | readWordsPerScreen нетипово для сім'ї (z=-2.4); maxReadWords нетипово для сім'ї (z=-2.3); sentenceWords нетипово для сім'ї (z=-2.1); maxText нетипово для сім'ї (z=-2.1) |
+| e7s1l5 We made it ourselves: myself, yourself, ourselves | 7 | 11 | 0.73 | 27 | 49 | 46 | 5 | 0.04 | 6 | readWordsPerScreen нетипово для сім'ї (z=-2.4); maxReadWords нетипово для сім'ї (z=-2.2); sentenceWords нетипово для сім'ї (z=-2.1); maxText нетипово для сім'ї (z=-2.1) |
 | e7s1l6 Family traditions and celebrations | 7 | 10 | 0.8 | 39 | 79 | 76 | 5.8 | 0.124 | 6 | gradedShare нетипово для сім'ї (z=2.4) |
 | e7s1l7 Our family, our traditions (фінал) | 7 | 9 | 0.89 | 24 | 35 | 29 | 5 | 0.092 | 5 | — |
 | e7s2l1 Pots, pans and plates: kitchen things | 7 | 9 | 0.56 | 43 | 68 | 64 | 6.8 | 0.031 | 5 | — |
@@ -205,17 +205,17 @@
 | e7s3l3 I’ve hurt my knee! What has happened? | 7 | 11 | 0.64 | 34 | 56 | 51 | 5.1 | 0.035 | 5 | — |
 | e7s3l4 When did it start? The Past Simple or the Present Perfect | 7 | 11 | 0.73 | 38 | 66 | 62 | 5.5 | 0.054 | 5 | — |
 | e7s3l5 You ought to stay in bed: advice | 7 | 11 | 0.64 | 31 | 54 | 48 | 5.5 | 0.028 | 6 | — |
-| e7s3l6 Take one tablet twice a day: reading medicine labels | 7 | 11 | 0.64 | 39 | 52 | 50 | 6.5 | 0.027 | 5 | maxReadWords нетипово для сім'ї (z=-2) |
+| e7s3l6 Take one tablet twice a day: reading medicine labels | 7 | 11 | 0.64 | 39 | 52 | 50 | 6.5 | 0.027 | 5 | — |
 | e7s3l7 A health page for new pupils (фінал) | 7 | 8 | 0.88 | 27 | 41 | 38 | 5 | 0.041 | 5 | — |
 | e7s4l1 Comedy, cartoon or adventure film? Film genres | 7 | 9 | 0.67 | 38 | 80 | 76 | 6.4 | 0.114 | 6 | — |
-| e7s4l2 At the theatre: the stage, the seats, the box office | 7 | 9 | 0.67 | 40 | 70 | 64 | 6.8 | 0.045 | 5 | — |
+| e7s4l2 At the theatre: the stage, the seats, the box office | 7 | 9 | 0.67 | 41 | 70 | 64 | 6.7 | 0.045 | 5 | — |
 | e7s4l3 We could see a play! Suggestions | 7 | 10 | 0.6 | 34 | 73 | 67 | 5.7 | 0.059 | 5 | — |
 | e7s4l4 Bored or boring? Interested or interesting? | 7 | 9 | 0.67 | 33 | 69 | 66 | 6.5 | 0.087 | 6 | — |
 | e7s4l5 Much better, a bit longer, not as funny as the book | 7 | 11 | 0.64 | 43 | 75 | 68 | 7.1 | 0.046 | 4 | typeVariety нетипово для сім'ї (z=-2.3) |
 | e7s4l6 Old enough to watch it? A film review | 7 | 10 | 0.6 | 47 | 86 | 81 | 7.4 | 0.038 | 5 | — |
 | e7s4l7 A weekend of films and plays (фінал) | 7 | 7 | 0.86 | 35 | 60 | 37 | 6 | 0.054 | 3 | readWordsPerScreen нетипово для сім'ї (z=2.2); typeVariety нетипово для сім'ї (z=-2.2) |
 | e7s5l1 A race, a match, a tournament: competitions | 7 | 10 | 0.6 | 38 | 74 | 72 | 6.1 | 0.086 | 5 | — |
-| e7s5l2 Joining a club: which club is right for you? | 7 | 11 | 0.64 | 38 | 92 | 88 | 5.1 | 0.062 | 6 | maxReadWords нетипово для сім'ї (z=2); maxText нетипово для сім'ї (z=2) |
+| e7s5l2 Joining a club: which club is right for you? | 7 | 11 | 0.64 | 39 | 105 | 101 | 5.2 | 0.062 | 6 | maxReadWords нетипово для сім'ї (z=3.2); maxText нетипово для сім'ї (z=3.2) |
 | e7s5l3 I used to play football, but now I swim | 7 | 11 | 0.64 | 37 | 85 | 82 | 6.5 | 0.034 | 5 | — |
 | e7s5l4 While we were playing, it started to snow | 7 | 10 | 0.7 | 34 | 66 | 61 | 5.9 | 0.041 | 5 | — |
 | e7s5l5 The first Ukrainian to win: famous athletes | 7 | 11 | 0.64 | 41 | 80 | 77 | 7.7 | 0.067 | 5 | sentenceWords нетипово для сім'ї (z=2) |
@@ -240,16 +240,16 @@
 | e8s1l3 What have you been doing? News in an email | 8 | 10 | 0.7 | 41 | 69 | 64 | 6.1 | 0.04 | 5 | — |
 | e8s1l4 You like music, don’t you? Question tags | 8 | 11 | 0.64 | 32 | 64 | 62 | 5.1 | 0.05 | 6 | — |
 | e8s1l5 Dear…, Best wishes: writing an email | 8 | 11 | 0.64 | 34 | 66 | 60 | 5.6 | 0.069 | 6 | — |
-| e8s1l6 We write to each other: a letter from England | 8 | 10 | 0.7 | 46 | 95 | 92 | 7.5 | 0.068 | 6 | maxReadWords нетипово для сім'ї (z=2.3); maxText нетипово для сім'ї (z=2.4) |
+| e8s1l6 We write to each other: a letter from England | 8 | 10 | 0.7 | 46 | 95 | 92 | 7.5 | 0.068 | 6 | maxReadWords нетипово для сім'ї (z=2.2); maxText нетипово для сім'ї (z=2.3) |
 | e8s1l7 Our penfriend club (фінал) | 8 | 9 | 0.89 | 24 | 43 | 37 | 5.5 | 0.036 | 5 | — |
-| e8s2l1 Sleep, food and exercise: a healthy lifestyle | 8 | 9 | 0.56 | 38 | 87 | 82 | 6.7 | 0.088 | 5 | — |
+| e8s2l1 Sleep, food and exercise: a healthy lifestyle | 8 | 9 | 0.56 | 38 | 87 | 82 | 6.8 | 0.091 | 5 | — |
 | e8s2l2 Too much sugar, not enough sleep | 8 | 9 | 0.67 | 37 | 73 | 67 | 6.1 | 0.042 | 5 | — |
 | e8s2l3 I enjoy cycling, I want to try climbing: -ing or to? | 8 | 9 | 0.67 | 36 | 84 | 80 | 5.9 | 0.058 | 5 | — |
 | e8s2l4 Take up a sport, give up fast food: phrasal verbs | 8 | 9 | 0.67 | 44 | 75 | 73 | 6.9 | 0.052 | 5 | — |
 | e8s2l5 Hiking, camping, cycling: active weekends | 8 | 8 | 0.63 | 44 | 78 | 71 | 6.9 | 0.038 | 5 | screens нетипово для сім'ї (z=-2.1) |
 | e8s2l6 How do we spend our free time? A class survey | 8 | 8 | 0.63 | 37 | 63 | 60 | 6.4 | 0.045 | 4 | screens нетипово для сім'ї (z=-2.1); typeVariety нетипово для сім'ї (z=-2.3) |
 | e8s2l7 Healthy week at the penfriend club (фінал) | 8 | 7 | 0.86 | 25 | 33 | 26 | 5.8 | 0.028 | 4 | — |
-| e8s3l1 Newspapers, magazines and news websites | 8 | 9 | 0.56 | 39 | 86 | 80 | 6.4 | 0.179 | 5 | longWordShare нетипово для сім'ї (z=2.9) |
+| e8s3l1 Newspapers, magazines and news websites | 8 | 9 | 0.56 | 40 | 86 | 80 | 6.4 | 0.18 | 5 | longWordShare нетипово для сім'ї (z=2.9) |
 | e8s3l2 Is it true? Reading the news online | 8 | 9 | 0.56 | 37 | 64 | 59 | 5.9 | 0.059 | 5 | — |
 | e8s3l3 A new park is being built: news reports | 8 | 10 | 0.6 | 35 | 61 | 57 | 6.4 | 0.022 | 5 | — |
 | e8s3l4 She said she was tired: reported statements | 8 | 10 | 0.6 | 42 | 81 | 79 | 6.3 | 0.085 | 6 | — |
@@ -287,7 +287,7 @@
 | e8s8l1 The UK, Ireland, Canada, Australia: where are they? | 8 | 10 | 0.6 | 40 | 81 | 77 | 6.8 | 0.123 | 5 | — |
 | e8s8l2 Rainy, dry or snowy? Climate around the world | 8 | 9 | 0.56 | 39 | 71 | 63 | 7.4 | 0.088 | 5 | — |
 | e8s8l3 British, Irish, Canadian: people and nationalities | 8 | 10 | 0.6 | 34 | 70 | 64 | 6.2 | 0.161 | 5 | longWordShare нетипово для сім'ї (z=2.4) |
-| e8s8l4 Much bigger, a bit smaller: comparing countries | 8 | 9 | 0.67 | 43 | 91 | 86 | 7.1 | 0.15 | 5 | longWordShare нетипово для сім'ї (z=2.1) |
+| e8s8l4 Much bigger, a bit smaller: comparing countries | 8 | 9 | 0.67 | 44 | 92 | 87 | 7.1 | 0.149 | 5 | longWordShare нетипово для сім'ї (z=2.1) |
 | e8s8l5 If I lived in Canada, I would… | 8 | 10 | 0.6 | 38 | 74 | 68 | 6.6 | 0.078 | 5 | — |
 | e8s8l6 If you could visit one country, which would you choose? | 8 | 9 | 0.67 | 35 | 71 | 66 | 6.6 | 0.063 | 5 | — |
 | e8s8l7 Around the English-speaking world (фінал) | 8 | 10 | 0.9 | 29 | 50 | 44 | 6.7 | 0.107 | 5 | — |
@@ -299,7 +299,7 @@
 | e9s1l6 My life story: a short autobiography | 9 | 10 | 0.7 | 44 | 83 | 78 | 6.9 | 0.074 | 6 | — |
 | e9s1l7 The club book: our life stories (фінал) | 9 | 9 | 0.89 | 24 | 39 | 36 | 5.9 | 0.046 | 5 | — |
 | e9s2l1 Air, water and land: our environment | 9 | 9 | 0.67 | 36 | 80 | 74 | 6.5 | 0.088 | 6 | — |
-| e9s2l2 Rare plants and animals of Ukraine | 9 | 10 | 0.7 | 49 | 68 | 63 | 7.8 | 0.066 | 5 | readWordsPerScreen нетипово для сім'ї (z=2.4); sentenceWords нетипово для сім'ї (z=2.2) |
+| e9s2l2 Rare plants and animals of Ukraine | 9 | 10 | 0.7 | 49 | 68 | 63 | 7.8 | 0.066 | 5 | readWordsPerScreen нетипово для сім'ї (z=2.3); sentenceWords нетипово для сім'ї (z=2.2) |
 | e9s2l3 It’s going to be a hot summer: predictions | 9 | 11 | 0.64 | 41 | 85 | 81 | 6.5 | 0.075 | 6 | — |
 | e9s2l4 In 2050 we will be living…: the Future Continuous | 9 | 10 | 0.7 | 39 | 72 | 69 | 7.3 | 0.054 | 5 | — |
 | e9s2l5 Forests must be protected: what can we do? | 9 | 10 | 0.7 | 42 | 63 | 60 | 7.3 | 0.07 | 5 | — |
@@ -361,7 +361,7 @@
 | e10s1l5 A friend in need: helping each other | 10 | 11 | 0.64 | 45 | 100 | 97 | 7.5 | 0.063 | 5 | — |
 | e10s1l6 Can I say something? Solving a conflict | 10 | 12 | 0.67 | 44 | 116 | 111 | 6.4 | 0.104 | 6 | — |
 | e10s1l7 Friends again: relationships and conflicts (фінал) | 10 | 10 | 0.9 | 57 | 186 | 183 | 7 | 0.095 | 5 | maxReadWords нетипово для сім'ї (z=2.3); maxText нетипово для сім'ї (z=2.3) |
-| e10s2l1 Why do people love sport? | 10 | 10 | 0.7 | 43 | 94 | 89 | 7.5 | 0.071 | 6 | — |
+| e10s2l1 Why do people love sport? | 10 | 10 | 0.7 | 43 | 94 | 89 | 7.5 | 0.067 | 6 | — |
 | e10s2l2 Risk losing, refuse to give up: verb patterns | 10 | 12 | 0.67 | 38 | 99 | 94 | 6 | 0.03 | 6 | sentenceWords нетипово для сім'ї (z=-2) |
 | e10s2l3 Big sports events in Ukraine and the world | 10 | 11 | 0.73 | 60 | 128 | 125 | 8.5 | 0.104 | 5 | — |
 | e10s2l4 Stop, remember, try: a change in meaning | 10 | 12 | 0.58 | 40 | 78 | 73 | 8.2 | 0.078 | 5 | — |
@@ -471,11 +471,11 @@
 
 Для z-оцінок sd не менше 10 % середнього; нижче наведено фактичне sd.
 
-- **4:lesson**: screens 9.13±0.67, gradedShare 0.62±0.06, readWordsPerScreen 26.19±2.86, maxReadWords 47.38±5.45, sentenceWords 4.67±0.39, longWordShare 0.06±0.04, typeVariety 4.5±0.61, maxText 43.23±5.66
+- **4:lesson**: screens 9.13±0.67, gradedShare 0.62±0.06, readWordsPerScreen 26.21±2.86, maxReadWords 47.38±5.45, sentenceWords 4.67±0.39, longWordShare 0.06±0.04, typeVariety 4.5±0.61, maxText 43.23±5.66
 - **4:boss**: screens 7±0, gradedShare 0.86±0, readWordsPerScreen 23.63±1.73, maxReadWords 36.13±3.48, sentenceWords 4.84±0.26, longWordShare 0.04±0.01, typeVariety 3.75±0.83, maxText 30.25±3.6
-- **5-6:lesson**: screens 9.52±0.67, gradedShare 0.65±0.07, readWordsPerScreen 30.55±4.18, maxReadWords 55.15±8, sentenceWords 5.26±0.58, longWordShare 0.06±0.03, typeVariety 5.06±0.68, maxText 50.65±7.76
-- **5-6:boss**: screens 7.22±0.42, gradedShare 0.86±0.01, readWordsPerScreen 23.17±3.39, maxReadWords 35.89±4.97, sentenceWords 5±0.31, longWordShare 0.07±0.02, typeVariety 3.72±0.56, maxText 29.33±5.14
-- **7-9:lesson**: screens 10.15±0.86, gradedShare 0.65±0.06, readWordsPerScreen 38.16±4.6, maxReadWords 71.93±10.08, sentenceWords 6.37±0.66, longWordShare 0.08±0.04, typeVariety 5.33±0.59, maxText 67.52±10.15
+- **5-6:lesson**: screens 9.52±0.67, gradedShare 0.65±0.07, readWordsPerScreen 30.56±4.18, maxReadWords 55.25±8.17, sentenceWords 5.26±0.58, longWordShare 0.06±0.03, typeVariety 5.06±0.68, maxText 50.75±7.93
+- **5-6:boss**: screens 7.22±0.42, gradedShare 0.86±0.01, readWordsPerScreen 23.22±3.42, maxReadWords 35.89±4.97, sentenceWords 5.01±0.32, longWordShare 0.07±0.02, typeVariety 3.72±0.56, maxText 29.33±5.14
+- **7-9:lesson**: screens 10.15±0.86, gradedShare 0.65±0.06, readWordsPerScreen 38.19±4.62, maxReadWords 72.03±10.33, sentenceWords 6.37±0.66, longWordShare 0.08±0.04, typeVariety 5.33±0.59, maxText 67.62±10.4
 - **7-9:boss**: screens 8.54±0.96, gradedShare 0.88±0.01, readWordsPerScreen 26.58±3.88, maxReadWords 44.13±8.79, sentenceWords 5.81±0.45, longWordShare 0.07±0.03, typeVariety 4.83±0.85, maxText 36.83±7.87
 - **10-11:lesson**: screens 11.24±0.75, gradedShare 0.65±0.07, readWordsPerScreen 46.38±8.67, maxReadWords 98.11±24.58, sentenceWords 7.52±0.76, longWordShare 0.09±0.04, typeVariety 5.72±0.45, maxText 93.89±25
 - **10-11:boss**: screens 10.06±0.9, gradedShare 0.89±0.02, readWordsPerScreen 34.88±13.7, maxReadWords 73.75±49.12, sentenceWords 7.02±0.68, longWordShare 0.09±0.02, typeVariety 4.5±1, maxText 69.19±50.17
